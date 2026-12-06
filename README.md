@@ -2,7 +2,7 @@
 
 Software engineer and founder of [AltTab Technologies](https://alttabtech.com). I design, build, publish and support native **Windows** and **Android** apps on my own, from the code to the store listings and privacy policies.
 
-**Currently open to full-time remote software engineering roles.**
+**Currently open to full-time roles in IT and software engineering.**
 
 [LinkedIn](https://www.linkedin.com/in/andrew-blaine-allen/) · [Website](https://alttabtech.com) · [Capstone ePortfolio](https://peacefuldivide.github.io/ePortfolio/)
 
@@ -12,19 +12,20 @@ Software engineer and founder of [AltTab Technologies](https://alttabtech.com). 
 
 | App | Platform | What it does | Stack |
 |---|---|---|---|
-| [**Kept**](https://alttabtech.com/kept.html) | Android (Google Play) | Private inventory and collections organizer with on-device barcode scanning, warranty reminders and biometric lock | Kotlin, MVVM, Jetpack Compose, Room, CameraX, WorkManager, Play Billing |
-| [**PadMute**](https://alttabtech.com/padmute.html) | Windows (Microsoft Store) | Mutes every microphone from a global hotkey or a game controller, with a live overlay | C++20, C++/WinRT, WinUI 3, Core Audio, Raw Input/HID |
-| [**Shutter Shade**](https://alttabtech.com/shuttershade.html) | Windows (Microsoft Store) | Blue light filter that steps aside for the games and creative apps you choose | C++, Win32, gamma ramps, multithreading |
-| [**LumaLens**](https://alttabtech.com/lumalens.html) | Android (Google Play) | Dims AMOLED screens below the system minimum, flicker-free, with burn-in protection | Kotlin, AccessibilityService, WindowManager, Coroutines |
+| [**Kept**](https://alttabtech.com/kept) | Android (Google Play) | Private inventory and collections organizer with on-device barcode scanning, warranty reminders and biometric lock | Kotlin, MVVM, Jetpack Compose, Room, CameraX, WorkManager, Play Billing |
+| [**Oilbook**](https://alttabtech.com/oilbook) | Android (Google Play) | Offline maintenance log for cars, trucks and small engines, with reminders by date, mileage or engine hours and PDF service history | Kotlin, Jetpack Compose, Hilt, Room, WorkManager, CameraX, Play Billing |
+| [**PadMute**](https://alttabtech.com/padmute) | Windows (Microsoft Store) | Mutes every microphone from a global hotkey or a game controller, with a live overlay | C++20, C++/WinRT, WinUI 3, Core Audio, Raw Input/HID |
+| [**Shutter Shade**](https://alttabtech.com/shuttershade) | Windows (Microsoft Store) | Blue light filter that steps aside for the games and creative apps you choose | C++, Win32, gamma ramps, multithreading |
+| [**LumaLens**](https://alttabtech.com/lumalens) | Android (Google Play) | Dims AMOLED screens below the system minimum, flicker-free, with burn-in protection | Kotlin, AccessibilityService, WindowManager, Coroutines |
 
-All four are free with an optional Pro upgrade, with no ads, no accounts and no analytics.
+All five are free with an optional Pro upgrade, with no ads, no accounts, and no analytics.
 
 ---
 
 ### How I work
 
 - **Native code** where it matters: Win32/C++ and WinUI 3 on Windows, Kotlin on Android.
-- **Privacy by default:** on-device processing, no telemetry, and privacy policies I write and maintain myself.
+- **Privacy by default:** on-device processing, no telemetry, and privacy policies, I write and maintain myself.
 - **Reliable upgrades:** database migrations written by hand with no destructive fallback, and Pro licensing enforced in app logic, not just the UI.
 - **Real-world testing:** hardware testing with Xbox, PlayStation and Switch controllers, and releases through Google Play Console and Microsoft Partner Center.
 
