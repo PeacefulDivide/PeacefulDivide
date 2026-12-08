@@ -25,8 +25,9 @@ All five are free with an optional Pro upgrade, with no ads, no accounts, and no
 ### How I work
 
 - **Native code** where it matters: Win32/C++ and WinUI 3 on Windows, Kotlin on Android.
-- **Privacy by default:** on-device processing, no telemetry, and privacy policies, I write and maintain myself.
+- **Privacy by default:** on-device processing, no telemetry, and privacy policies I write and maintain myself.
 - **Reliable upgrades:** database migrations written by hand with no destructive fallback, and Pro licensing enforced in app logic, not just the UI.
+- **AI-assisted development:** I use AI coding tools to speed up implementation, refactoring and documentation, and I verify the output with tests, code review and build-enforced checks before it ships.
 - **Real-world testing:** hardware testing with Xbox, PlayStation and Switch controllers, and releases through Google Play Console and Microsoft Partner Center.
 
 ### Tech
